@@ -9,13 +9,11 @@
     
 /* Seção: Unidade Próxima */
 .unidade-proxima {
-    background: #ffffff;
     padding: 0 20px;
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    min-height: 85vh;
-    margin-top: -60px;
+    height: 92vh;
     overflow: hidden;
 }
 
@@ -24,7 +22,6 @@
     width: 100%;
     display: flex;
     align-items: center;
-    gap: 100px;
     position: relative;
 }
 
@@ -39,21 +36,24 @@
     border-radius: 50%;
     background-color: #1a3a52;
     z-index: 1;
+    /* Ajuste de posição conforme original */
     transform: translate(-140px, 135px);
 }
 
 .hospital-image {
     width: 800px;
     height: 800px;
-    border-radius: 50%;
+    border-radius: 50%; /* Formato redondo */
     object-fit: cover;
     display: block;
     position: relative;
     z-index: 2;
+    /* Mesma translação do círculo para alinhar */
     transform: translate(-140px, 135px);
 }
 
 .text-content {
+    margin-top: 100px;
     width: 55%;
     padding-right: 40px;
 }
@@ -65,14 +65,6 @@
     margin-bottom: 30px;
     line-height: 1.1;
     letter-spacing: -0.5px;
-    transform: translate(-180px, 110px);
-}
-
-.text-content .highlight {
-    color: #1a3a52;
-    font-weight: 700;
-    display: block;
-    transform: translate(60px, 10px);
 }
 
 .text-content p {
@@ -81,7 +73,6 @@
     line-height: 1.8;
     text-align: justify;
     font-weight: 400;
-    transform: translate(-120px, 95px);
 }
 
 
@@ -104,75 +95,6 @@ body {
     background-color: #f4f7f6;
     overflow-x: hidden;
 }
-
-.unidade-proxima {
-    background: #ffffff;
-    padding: 0 20px;
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    min-height: 85vh;
-    margin-top: -60px;
-    overflow: hidden;
-}
-
-.content-wrapper {
-    max-width: 1400px;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 100px;
-    position: relative;
-}
-
-.image-container { position: relative; }
-
-.blue-circle { position: absolute; width: 800px; height: 800px; border-radius: 50%; background-color: #1a3a52; z-index: 1;
-transform: translate(-140px, 135px); }
-.hospital-image { width: 800px; height: 800px; border-radius: 50%; object-fit: cover; display: block; position: relative; z-index: 2; transform: translate(-140px, 135px); }
-.text-content { width: 55%; padding-right: 40px; }
-.text-content h1 { font-size: 45px; font-weight: 700; color: #1a3a52; margin-bottom: 30px; line-height: 1.1; letter-spacing: -0.5px; transform: translate(-180px, 110px); }
-.text-content .highlight { color: #1a3a52; font-weight: 700; display: block; transform: translate(60px, 10px); }
-.text-content p { font-size: 17px; color: #1a3a52; line-height: 1.8; text-align: justify; font-weight: 400; transform: translate(-120px, 95px); }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-    color: #333;
-    line-height: 1.6;
-    background-color: #f4f7f6;
-    overflow-x: hidden;
-}
-
-.unidade-proxima {
-    background: #ffffff;
-    padding: 0 20px;
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    min-height: 85vh;
-    margin-top: -60px;
-    overflow: hidden;
-}
-
-.content-wrapper {
-    max-width: 1400px;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 100px;
-    position: relative;
-}
-
 
 .nos-encontre {
     position: relative;
@@ -268,7 +190,7 @@ body {
     <div class="content-wrapper">
         <div class="image-container">
             <div class="blue-circle"></div>
-            <img src="{% static 'images/HospitalAzul.png' %}" 
+            <img src="{% static 'images/AzulHosp.png' %}"   
                  alt="Hospital SIMED" 
                  class="hospital-image">
         </div>
@@ -276,8 +198,9 @@ body {
             <h1>Unidade mais  
 <span class="highlight">PRÓXIMA</span></h1>
             <p>
-                Contamos com um sistema inteligente que localiza a unidade SIMED mais próxima de você. 
-                Basta informar seu CEP e, em segundos, mostraremos qual clínica atende sua região!
+                A SIMED está sempre ao seu alcance. Nossas unidades foram cuidadosamente distribuídas para oferecer praticidade, conforto e atendimento de excelência onde você estiver. Cada clínica conta com estrutura moderna, equipe especializada e serviços completos para garantir agilidade no seu cuidado.
+                <br> <br>
+                Consulte a unidade SIMED mais próxima e encontre o serviço ideal para você. Estamos preparados para atender com rapidez, qualidade e a atenção que sua saúde merece, seja para consultas, exames ou acompanhamento contínuo. Nas unidades SIMED, você encontra portas sempre abertas e profissionais prontos para acolher você em cada etapa.
             </p>
         </div>
     </div>

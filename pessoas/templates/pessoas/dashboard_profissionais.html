@@ -280,7 +280,7 @@
                             <a href="{% url 'editar_profissional' prof.id %}" class="btn-action btn-editar">
                                 <i class="bi bi-pencil"></i> Editar
                             </a>
-                            <a href="{% url 'configurar_horarios' prof.id %}" class="btn-action btn-success">
+                            <a href="{% url 'dashboard_horarios' %}" class="btn-action btn-success">
                                 <i class="bi bi-calendar-week"></i> Horários
                             </a>
                             <form method="post" action="{% url 'remover_profissional' prof.id %}" style="display:inline;" onsubmit="return confirm('Tem certeza que deseja remover este profissional?');">
